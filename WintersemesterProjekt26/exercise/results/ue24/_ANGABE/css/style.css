@@ -1,15 +1,18 @@
 /* Internes Stylesheet */
-html, body {
+html,
+body {
     margin: 0;
     padding: 0;
     background-color: rgb(36, 36, 36);
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
+
 #header {
     color: #fff;
-    background-color: rgb(203, 112, 64);
+    background-color: rgb(225, 134, 131);
     margin-bottom: 2%;
 }
+
 h1 {
     margin: 0;
     padding: 1% 0;
@@ -19,18 +22,57 @@ h1 {
 /***********************************
 *    DEFINITION > NAVIGATION MITTELS GRID SYSTEM    *
 *********************************************/
+#navigation {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    width: 55%;
+    margin: 0 auto;
+}
 
+#navigation a {
+    display: block;
+    background-color: rgb(192, 192, 192);
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    padding: 12px 0;
+}
 
-
-
-
+#navigation a:hover {
+    background-color: rgb(225, 134, 131);
+    color: #fff;
+}
 
 /***********************************
 *    DEFINITION > BILDER GALERIE MITTELS GRID SYSTEM   *
 *********************************************/
 /* Ergänze alles was du für deine Bildergalerie brauchst */
+#galerie {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 15px;
+    width: 55%;
+    margin: 50px auto;
+}
 
+#galerie img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border: 4px dotted rgb(225, 134, 131);
+    box-sizing: border-box;
+}
 
+.content {
+    width: 55%;
+    margin: 50px auto;
+    color: #f0f0f0;
+    line-height: 1.6;
+}
 
-
-
+.content h2 {
+    color: rgb(225, 134, 131);
+}
