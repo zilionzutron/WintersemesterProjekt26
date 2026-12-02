@@ -1,0 +1,36 @@
+/* Internes Stylesheet */
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(36, 36, 36);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#header {
+    color: #fff;
+    background-color: rgb(203, 112, 64);
+    margin-bottom: 2%;
+}
+h1 {
+    margin: 0;
+    padding: 1% 0;
+    text-align: center;
+}
+
+/***********************************
+*    DEFINITION > NAVIGATION MITTELS GRID SYSTEM    *
+*********************************************/
+
+
+
+
+
+
+/***********************************
+*    DEFINITION > BILDER GALERIE MITTELS GRID SYSTEM   *
+*********************************************/
+/* Ergänze alles was du für deine Bildergalerie brauchst */
+
+
+
+
+

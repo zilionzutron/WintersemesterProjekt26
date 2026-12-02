@@ -1,0 +1,88 @@
+
+			*{
+				/* to remove all default margin and padding for every object on the page */
+				margin: 0;
+				padding: 0;
+				/*This makes dealing with the sizes of elements much easier*/
+				box-sizing: border-box;
+			}
+
+			/*To implement the font, add the necessary information here. */
+			@font-face{
+				font-family: 'Orbitron';
+				src: url('../font/Orbitron/Orbitron-Regular.woff') format('woff'),
+					 url('../font/Orbitron/Orbitron-Regular.ttf') format('truetype');
+				font-weight: normal;
+				font-style: normal;
+			}
+
+			body{
+				/*add the required information here*/
+				font-family: 'Orbitron', 'Century Gothic', Arial, sans-serif;
+				letter-spacing: 2px;
+				background-image: url('../images/snowboarding.svg'), url('../images/stripes-light.png');
+				background-repeat: no-repeat, repeat;
+				background-position: center, top left;
+				background-attachment: fixed, scroll;
+				background-size: auto 90%, auto;
+            }
+			header{
+				background-color: black;
+				text-align:center;
+				color: white;
+				padding: 20px;
+			}
+			header h1{
+				text-transform: uppercase;
+				font-size: 1.5em;
+				font-weight: normal;
+			}
+			
+
+			div{
+				width: 600px;
+				height: 300px;
+				margin: 30px auto; 
+				background-color:white;
+				box-shadow: 0px 0px 10px rgb(145, 144, 144); /*The box-shadow CSS property adds shadow effects around an element's frame. A box shadow is described by X and Y offsets relative to the element, blur and spread radius, and color.*/
+				padding: 10px;
+			}
+
+			div p{
+				color:white;
+				font-weight: bolder;
+				font-size: 150%;
+
+			}
+			
+			
+			#background_v1{
+				/*add the required information here*/
+				background-image: url('../images/background_image_1.jpg');
+				background-repeat: no-repeat;
+				background-size: cover;
+				background-position: center;
+			}
+
+			#background_v2{
+				/*add the required information here*/
+				background-color: black;
+				background-image: url('../images/background_image_2.jpg');
+				background-repeat: no-repeat;
+				background-size: 45%;
+				background-position: right center;
+			}
+
+			#background_v3{
+				/*add the required information here*/
+				background-image: linear-gradient(45deg, black, rgba(255, 128, 0, 1));
+			}
+
+			#background_v4{
+				  /* Use "linear-gradient" to add a darken background effect to the image (photographer.jpg). 
+				  This will make the text easier to read */
+				background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../images/background_image_3.jpg');
+				background-repeat: no-repeat;
+				background-size: cover;
+				background-position: center;
+			}

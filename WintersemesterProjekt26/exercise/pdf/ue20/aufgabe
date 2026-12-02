@@ -1,0 +1,61 @@
+"Meine Fan-Seite"
+ 
+
+Erstelle eine kleine Website (3 Seiten) zu einem Thema, das dich begeistert, zum Beispiel: Lieblingsspiel, Film oder Serie, Musik-Artist, Auto, Sportverein, Buch, Anime oder Manga, Tech-Gadget, Tier
+
+Gestalte die Seite mit CSS so, dass sie einheitlich, lesbar und ansprechend wirkt.
+1. Inhaltliche Anforderungen
+
+Seite 1: Startseite (index.html)
+
+    Überschrift (h1) mit dem Titel deiner Fan-Seite
+    Kurzer Einleitungstext (mindestens 3 bis 4 Sätze): Worum geht es, und warum begeistert dich das Thema?
+    Mindestens eine Zwischenüberschrift (h2) mit einem weiteren Abschnitt, z. B. „Steckbrief“ oder „Fakten“
+    Mindestens ein Bild
+    Navigation zu allen Seiten
+
+Seite 2: Galerie (galerie.html)
+
+    Mindestens 6 Bilder zum Thema, jeweils mit sinnvollem alt-Text
+    Bilder sollte hinsichtlich ihre Größe aufeinander abgestimmt werden.
+    Navigation zu allen Seiten
+
+Seite 3: Multimedia (multimedia.html)
+
+    Mindestens je ein Element aus diesen Gruppen:
+        Audio (<audio>)
+        Video (<video>)
+    Zu jedem Element eine kurze Beschreibung
+    Navigation zu allen Seiten
+
+ 
+2. CSS-Anforderungen
+
+Setze mindestens diese Punkte in deiner style.css um:
+Bereich 	Anforderung
+Body 	Schriftart (font-family), Hintergrundfarbe, Textfarbe
+Schrift 	Mindestens bei h1, h2 und p eigene Farbe, Größe oder Ausrichtung
+Selektoren 	Mindestens je ein Element-, ID- und Klassenselektor sinnvoll eingesetzt
+Box-Modell 	Mindestens ein Bereich (div) mit width, padding, border und margin
+Links 	Navigation und Links mit den Pseudoklassen :link, :visited, :hover, :active gestaltet (Reihenfolge LVHA!)
+Bilder 	Bilder mit Rahmen und Abständen gestaltet (z. B. border, margin)
+Einheitlichkeit 	Alle drei Seiten sehen zusammengehörig aus (gleiche Farben, Schriften, Navigation)
+ 
+3. Technische Anforderungen
+
+Ordnerstruktur:
+ 
+
+ 
+
+    Achte auf eine übersichtliche und logische Ordnerstruktur
+    Alle Dateinamen klein geschrieben, ohne Leerzeichen und Umlaute (z. B. hintergrund-bild.jpg)
+    Verweise zwischen den Seiten und auf Dateien mit relativen Pfaden
+
+Codestruktur
+
+    Vollständiges HTML-Grundgerüst in jeder Datei (<!DOCTYPE html>, lang, meta charset, title)
+    Saubere Einrückung, damit man die Verschachtelung erkennt
+    Eine externe CSS-Datei, die in allen drei Seiten eingebunden wird
+    Keine Inline-Styles
+
