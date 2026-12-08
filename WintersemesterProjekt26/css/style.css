@@ -7,10 +7,11 @@
 body {
     font-family: "Montserrat";
     margin: 2vw;
+    background-color: #e7b7ff;
 }
 
 #assignmentsButtonIndex {
-    background-color: #244F32;
+    background-color: #8e4e81;
     border: black solid 4px;
     color: white;
     padding: 1rem;
@@ -23,7 +24,7 @@ body {
 }
 
 #assignmentsButtonIndex:hover {
-    background-color: #007f2a;
+    background-color: #1f0038;
     border-radius: 36px;
     transition: var(--agressive-snap);
     font-weight: 120;
