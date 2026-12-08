@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --agressive-snap: all 0.5s cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+body {
+    font-family: "Montserrat";
+    margin: 2vw;
+}
+
+#assignmentsButtonIndex {
+    background-color: #244F32;
+    border: black solid 4px;
+    color: white;
+    padding: 1rem;
+    border-radius: 12px;
+    transition: all 0.5s ease;
+    text-decoration: none;
+    margin: 1vh;
+    display: inline-block;
+    font-weight: 900;
+}
+
+#assignmentsButtonIndex:hover {
+    background-color: #007f2a;
+    border-radius: 36px;
+    transition: var(--agressive-snap);
+    font-weight: 120;
+    font-size: 1.1rem;
+}

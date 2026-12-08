@@ -1,0 +1,33 @@
+/* BASIC DESIGN - keine Änderungen notwendig*/
+* {
+	box-sizing: border-box;
+}
+header {
+	text-align: center;
+	padding: 1.5% 0;
+	margin: 0 0 2% 0;
+	background-color: #000;
+	color: #fff;
+}
+header h1 {
+	font-size: 300%;
+	text-transform: uppercase; 
+	font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* TO DO IM CSS - STARTET HIER */
+/* ---------------------------------------------- */
+body {
+	margin: 0 0 3% 0;
+	padding: 0;
+	font-family: Arial, sans-serif;
+
+	/* TO DO > FARBVERLAUF als Hintergrund einbinden */
+	
+
+}
+
+/* TO DO > GRID GALLERY 1 aufbauen - 3 Spalten, Abstand zwischen Spalten und zum Rand */ 
+
+
+/* TO DO > Bilder der Galerie anpassen - Breite = 100% */
