@@ -1,0 +1,153 @@
+/************ GENERAL ************/
+body {
+	background-color: #302c32;
+	background-image: url('../images/background.jpg');
+	background-size: cover;
+	background-position: center;
+	background-attachment: fixed;
+	background-repeat: no-repeat;
+	color: #fff;
+	font-family: 'Century Gothic', Arial, sans-serif;
+	padding: 25px 0;
+	margin: 0;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+/************ WRAPPER ************/
+#wrapper {
+	width: 70%;
+	margin: 0 auto;
+	background-color: rgba(48, 44, 50, 0.85);
+	border: 2px solid #fff;
+	padding: 2%;
+}
+
+/************ HEADER ************/
+.header-img {
+	width: 100%;
+	height: auto;
+	display: block;
+}
+
+header h1 {
+	text-align: center;
+	text-transform: uppercase;
+	color: #dcb3ff;
+	font-size: 58px;
+	font-weight: bold;
+	letter-spacing: 4px;
+	line-height: 1.2;
+	margin: 54px 0 26px 0;
+}
+
+.header-divider {
+	border: none;
+	height: 2px;
+	background-color: #d9b3ff;
+	margin: 0;
+}
+
+.subtitle {
+	text-align: center;
+	font-style: italic;
+	font-weight: normal;
+	font-size: 32px;
+	color: #f1f1f1;
+	margin: 26px 0 57px 0;
+}
+
+/************ INFO CARDS GRID ************/
+.info-grid {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 38px;
+}
+
+.info-card {
+	background-color: rgba(255, 255, 255, 0.95);
+	border-radius: 12px;
+	padding: 44px 38px;
+	color: #323230;
+}
+
+.info-card img {
+	width: 70%;
+	height: auto;
+	display: block;
+	margin: 0 auto 38px auto;
+}
+
+.info-card h2 {
+	color: #5a3c78;
+	text-transform: uppercase;
+	text-align: center;
+	font-size: 27px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	margin: 0 0 22px 0;
+}
+
+.info-card p {
+	text-align: justify;
+	font-size: 19px;
+	line-height: 2;
+	color: #323230;
+	margin: 0;
+}
+
+/************ GALERIE GRID ************/
+.galerie-section {
+	margin-top: 135px;
+}
+
+.galerie-section h2 {
+	text-align: center;
+	text-transform: uppercase;
+	color: #dcb3ff;
+	font-size: 58px;
+	font-weight: bold;
+	letter-spacing: 4px;
+	line-height: 1.2;
+	margin: 0 0 32px 0;
+}
+
+.galerie-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 25px;
+}
+
+.galerie-grid img {
+	width: 100%;
+	height: auto;
+	display: block;
+	border-radius: 12px;
+	opacity: 0.7;
+	transition: opacity 0.3s ease;
+}
+
+.galerie-grid img:hover {
+	opacity: 1;
+}
+
+/************ FOOTER ************/
+footer {
+	margin-top: 64px;
+	border-top: 1px solid #fff;
+	padding: 20px 0 70px 0;
+	text-align: center;
+	font-size: 16px;
+	color: #fff;
+}
+
+footer p {
+	margin: 0;
+}
+
+footer a {
+	color: #fff;
+	text-decoration: underline;
+}
