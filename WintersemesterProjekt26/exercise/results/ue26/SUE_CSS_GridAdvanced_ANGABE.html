@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Layout</title>
+    <style>
+        /* Basic Styling */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, sans-serif;
+            background-color: #f0f0f0;
+        }
+        h1 {
+            background-color: salmon;
+            color: white;
+            padding: 15px;
+            font-size: 20px;
+        }
+        
+        /* --------------------------------------------- */
+        /* GRID mit drei Spalten anlegen:
+        Spalten sollten sich automatisch an den Platz anpassen */
+        #grid_container {
+
+            /* GRID System anlegen: */
+            
+            
+            /* Voreinstellungen */
+            width: 900px;
+            margin: 3% auto;
+            background-color: #fff;
+            color: white;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .item {
+            padding: 20px;
+            background-color: lightgreen;
+        }
+
+        /* --------------------------------------------- */
+        /* #### --- Layout-Bereiche INNERHALB des GRIDS: */
+
+        /* BEREICH #1 - Element über zwei Spalten */
+       
+
+
+
+        /* BEREICH #2 - Element über zwei Zeilen */
+       
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS GRID - Advanced</h1>
+
+    <div id="grid_container">
+        <div class="item">Bereich über zwei Spalten</div>
+        <div class="item">Einfaches Item</div>
+        <div class="item">Einfaches Item</div>
+        <div class="item">Einfaches Item</div>
+        <div class="item">Bereich über zwei Zeilen</div>
+        <div class="item">Einfaches Item</div>
+        <div class="item">Einfaches Item</div>
+    </div>
+
+</body>
+
+</html>
